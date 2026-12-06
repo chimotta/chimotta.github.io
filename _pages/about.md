@@ -51,7 +51,7 @@ I work on questions in **labor economics** and **spatial economics**. I combine 
 
 **Monopsony Power Across Firms** (with Sydnee Caldwell, Ingrid Haegele, and Joerg Heining)
 
-**On-the-Job Training in the Age of AI** (with Jinci Liu and Dominik Wehr)
+**Learning in the Age of AI** (with Jinci Liu and Dominik Wehr)
 
 **Product and Labor Market Power: Evidence from Firm-to-Firm Networks** (with Eugenia Menaguale)  
 [extended abstract](https://eumena.github.io/files/mm_ext_abstract.pdf)
